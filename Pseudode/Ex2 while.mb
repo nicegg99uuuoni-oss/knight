@@ -1,0 +1,8 @@
+START
+INPUT N
+SET total = 0
+SET i = 1
+WHILE i <= N Do
+     INPUT price
+     SET total = total + price
+     SET i 

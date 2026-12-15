@@ -1,0 +1,27 @@
+START
+ INPUT quantity
+ SET total = 35*quantity
+ OUTPUT total
+ END
+
+ START
+ INPUT x
+ IF x > >=  < <= == !=
+ IF x >= threshold THEN
+    OUTPUT "YES"
+ELSE
+    OUTPUT "NO"
+END IF
+END
+
+ START
+ TNRUT quantity
+ SET total = 50*quantity
+ IF quantity >= 3 THEN 
+    SET discount = total*0.10
+ELSE
+    SET discount = 0
+END IF
+SET net = total - discount
+OUT net
+END
